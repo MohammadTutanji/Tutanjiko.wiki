@@ -9,8 +9,8 @@ Text inserted here
 * option 2
 * option 3
 ### Heading 3
-|tutanjiko|tutanji|Deyaa|
+|tutanjiko|tutanji|Diyaa|
 ---|---|---
 #### Heading 4
-
+![](https://github.com/MohammadTutanji/Tutanjiko/blob/main/tutanji.jpg)
 Welcome to the Tutanjiko wiki!
