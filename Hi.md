@@ -1,3 +1,7 @@
+# What is Edugate
+## A platform for the university where we can view registered subjects
+
+
 # Heading 1 
 ## Heading 2
 Text inserted here 
